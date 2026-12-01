@@ -11,7 +11,7 @@ columns:
      
       * 750 Channel View Drive,
       * Port Aransas, TX 78373
-    image: assets/images/placeholders/UTMSI.png
+    logo: assets/images/placeholders/UTMSI.png
     links:
     - text: The Casey Lab
       href: https://caseylab.weebly.com
